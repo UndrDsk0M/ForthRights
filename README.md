@@ -26,3 +26,7 @@ Initial release of ...
 * [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
 
 **Enjoy!**
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
